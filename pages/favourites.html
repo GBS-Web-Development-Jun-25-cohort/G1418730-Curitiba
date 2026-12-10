@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (Google Analytics): counts the visits to the website -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-197BR9H4ZR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-197BR9H4ZR');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO: description shown by search engines -->
+  <meta name="description" content="Your saved places in Curitiba. Build your own list of attractions to visit.">
+  <meta name="author" content="Daniel Camargo Moreira">
+
+  <!-- Open Graph: how the page looks when the link is shared on social media -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Curitiba City Guide">
+  <meta property="og:title" content="Curitiba City Guide | My Places">
+  <meta property="og:description" content="Your saved places in Curitiba. Build your own list of attractions to visit.">
+  <meta property="og:image" content="../media/images/parque-barigui.webp">
+  <meta property="og:image:alt" content="Capybaras by the lake in Barigui Park, Curitiba">
+  <meta property="og:locale" content="en_GB">
+  <title>Curitiba City Guide | My Places</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Icon shown in the browser tab -->
+  <link rel="icon" type="image/png" sizes="64x64" href="../media/images/favicon.png?v=2">
+  <link rel="icon" type="image/svg+xml" href="../media/images/favicon.svg?v=2">
+  <link rel="apple-touch-icon" href="../media/images/favicon.png?v=2">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <a href="index.html" class="logo"><img src="../media/images/curitiba-icon.svg" alt="" class="logo-icon"><span><span class="logo-highlight">Curitiba</span> City Guide</span></a>
+    <!-- Menu button (three lines): only visible on phones and tablets -->
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav id="main-menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="attractions.html">Attractions</a></li>
+        <li><a href="favourites.html" aria-current="page">My Places</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== My Places ===== -->
+  <main class="container">
+    <h1 class="page-title" id="fav-title">My Places</h1>
+
+    <!-- State with saved places: filled by JavaScript -->
+    <div id="fav-content" hidden>
+      <p class="page-intro" id="fav-summary">You have <strong>0</strong> saved attractions.</p>
+      <div class="card-grid" id="fav-list"></div>
+    </div>
+
+    <!-- Empty state: appears when nothing has been saved -->
+    <section class="empty-state" id="fav-empty">
+      <svg class="empty-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 20.5s-7.5-4.6-9.3-9.4C1.4 7.6 3.6 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.6 0 5.8 3.6 4.5 7.1-1.8 4.8-9.3 9.4-9.3 9.4z"></path>
+      </svg>
+      <h2>No places saved yet</h2>
+      <p>Tap &ldquo;Add to Favourites&rdquo; on any attraction to keep it here.</p>
+      <a href="attractions.html" class="btn-browse">Browse attractions</a>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <!-- Footer / Contact Us -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <h3>Contact Us</h3>
+      <p>Email: <a href="mailto:infocuritiba@mywebsite.com">infocuritiba@mywebsite.com</a></p>
+      <p>Phone: +55 41 9123 456789</p>
+      <p>Address: Rua XV, 101, Curitiba, Brazil</p>
+      <div class="social-links">
+        <a href="https://www.facebook.com/curitiba" target="_blank" rel="noopener">Facebook</a> | <a href="https://www.instagram.com/curitiba" target="_blank" rel="noopener">Instagram</a> | <a href="https://twitter.com/curitiba" target="_blank" rel="noopener">Twitter</a>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; 2026 Curitiba City Guide. All rights reserved.</p>
+      <p>CPU4104 Web Development | Made by Daniel Camargo Moreira | Student ID: G1418730 | Global Banking School, London</p>
+    </div>
+  </footer>
+
+</body>
+</html>
