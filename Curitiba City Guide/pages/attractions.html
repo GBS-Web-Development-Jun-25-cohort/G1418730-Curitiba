@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (Google Analytics): counts the visits to the website -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-197BR9H4ZR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-197BR9H4ZR');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO: description shown by search engines -->
+  <meta name="description" content="Explore Curitiba's attractions: parks, landmarks, museums, culture, food and shopping. Filter, search and save your favourite places.">
+  <meta name="author" content="Daniel Camargo Moreira">
+
+  <!-- Open Graph: how the page looks when the link is shared on social media -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Curitiba City Guide">
+  <meta property="og:title" content="Curitiba City Guide | Attractions">
+  <meta property="og:description" content="Explore Curitiba's attractions: parks, landmarks, museums, culture, food and shopping. Filter, search and save your favourite places.">
+  <meta property="og:image" content="../media/images/jardim-botanico.webp">
+  <meta property="og:image:alt" content="The glass greenhouse of the Jardim Botânico in Curitiba">
+  <meta property="og:locale" content="en_GB">
+  <title>Curitiba City Guide | Attractions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Icon shown in the browser tab -->
+  <link rel="icon" type="image/png" sizes="64x64" href="../media/images/favicon.png?v=2">
+  <link rel="icon" type="image/svg+xml" href="../media/images/favicon.svg?v=2">
+  <link rel="apple-touch-icon" href="../media/images/favicon.png?v=2">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <a href="index.html" class="logo"><img src="../media/images/curitiba-icon.svg" alt="" class="logo-icon"><span><span class="logo-highlight">Curitiba</span> City Guide</span></a>
+    <!-- Menu button (three lines): only visible on phones and tablets -->
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav id="main-menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="attractions.html" aria-current="page">Attractions</a></li>
+        <li><a href="favourites.html">My Places</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Attractions ===== -->
+  <main class="container">
+    <h1 class="page-title">Attractions in Curitiba</h1>
+    <p class="page-intro">Discover the best places to visit in the Green Capital.</p>
+
+    <!-- Search (works with JavaScript) -->
+    <form class="search-box search-box--page" role="search" id="search-form">
+      <label for="search" class="visually-hidden">Filter attractions</label>
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"></circle>
+        <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+      </svg>
+      <input type="search" id="search" name="q" placeholder="Search attractions...">
+    </form>
+
+    <!-- Category filters -->
+    <div class="filters" role="group" aria-label="Filter by category">
+      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter-btn" data-filter="park" aria-pressed="false">Parks</button>
+      <button type="button" class="filter-btn" data-filter="landmark" aria-pressed="false">Landmarks</button>
+      <button type="button" class="filter-btn" data-filter="museum" aria-pressed="false">Museums</button>
+      <button type="button" class="filter-btn" data-filter="culture" aria-pressed="false">Culture</button>
+      <button type="button" class="filter-btn" data-filter="food" aria-pressed="false">Food</button>
+      <button type="button" class="filter-btn" data-filter="shopping" aria-pressed="false">Shopping</button>
+    </div>
+
+    <p class="no-results" hidden>No attractions match your search.</p>
+
+    <!-- Attraction cards
+         id = data-id   : unique name, lowercase, no accents (used by favourites and Home links)
+         data-category  : used by the filter buttons
+         .card-details  : extra information, hidden until "View details" is pressed -->
+    <section class="card-grid" id="attraction-list" aria-label="List of attractions">
+
+      <!-- 1. Jardim Botânico (Botanic Garden)-->
+      <article class="card" id="jardim-botanico" data-id="jardim-botanico" data-category="park">
+        <div class="card-photo">
+          <img src="../media/images/jardim-botanico.webp" alt="Glass greenhouse of the Jardim Botânico surrounded by French-style gardens" width="576" height="528">
+          <span class="photo-credit">Photo: Cristianlourenco / Dreamstime</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Park</p>
+          <h2 class="card-title">The Botanical Garden (Jardim Botânico)</h2>
+          <p class="card-desc">Glass greenhouse in French-style gardens.</p>
+          <p class="card-location">Jardim Botânico</p>
+          <div class="card-details" id="details-jardim-botanico" hidden>
+            <p>Curitiba's best-known postcard, opened in 1991. The metal-and-glass greenhouse holds plants from the Brazilian forest, surrounded by lakes, fountains and walking paths.</p>
+            <ul>
+              <li>Opening hours: daily, 6am to 7:30pm (greenhouse 9am to 5pm)</li>
+              <li>Price: free</li>
+              <li>Tip: go early on a weekday to avoid the crowds</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-details" aria-expanded="false" aria-controls="details-jardim-botanico">View details</button>
+            <a href="#find-way" class="btn btn-map map-link" aria-label="Map of The Botanical Garden" data-place="Jardim Botânico, Curitiba">Map</a>
+            <button type="button" class="btn btn-fav" aria-pressed="false">Add to Favourites</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. Ópera de Arame (Wire Opera) -->
+      <article class="card" id="opera-de-arame" data-id="opera-de-arame" data-category="landmark">
+        <div class="card-photo">
+          <img src="../media/images/opera-de-arame.webp" alt="Aerial view of the Ópera de Arame, a round steel and glass theatre reached by a bridge over a lake in a forested quarry" width="739" height="415">
+          <span class="photo-credit">Photo: Cristianlourenco / Dreamstime</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Landmark</p>
+          <h2 class="card-title">The Wire Opera House (Ópera de Arame)</h2>
+          <p class="card-desc">Steel-and-glass theatre over a lake.</p>
+          <p class="card-location">Parque das Pedreiras (north of the centre)</p>
+          <div class="card-details" id="details-opera-de-arame" hidden>
+            <p>The "Wire Opera House" opened in 1992 in a former quarry. It is built from steel tubes and glass and is reached by a bridge over the lake.</p>
+            <ul>
+              <li>Opening hours: Tuesday to Sunday</li>
+              <li>Price: paid entry (check the official website)</li>
+              <li>Tip: visit even when there is no show</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-details" aria-expanded="false" aria-controls="details-opera-de-arame">View details</button>
+            <a href="#find-way" class="btn btn-map map-link" aria-label="Map of The Wire Opera House" data-place="Ópera de Arame, Curitiba">Map</a>
+            <button type="button" class="btn btn-fav" aria-pressed="false">Add to Favourites</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. Parque Barigui (Barigui Park) -->
+      <article class="card" id="parque-barigui" data-id="parque-barigui" data-category="park">
+        <div class="card-photo">
+          <img src="../media/images/parque-barigui.webp" alt="Capybaras resting on the grass beside the lake in Parque Barigui, with apartment buildings behind" width="900" height="600">
+          <span class="photo-credit">Photo: Marcelo Harassen do Ó / Unsplash</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Park</p>
+          <h2 class="card-title">The Barigui Park (Parque Barigui)</h2>
+          <p class="card-desc">Lake, trails and capybaras.</p>
+          <p class="card-location">Bigorrilho (west of the centre)</p>
+          <div class="card-details" id="details-parque-barigui" hidden>
+            <p>One of the most popular parks in the city, with a large lake, walking and cycling paths, sports areas and families of capybaras living by the water.</p>
+            <ul>
+              <li>Price: free</li>
+              <li>Best for: walking, picnics, seeing capybaras</li>
+              <li>Tip: watch the capybaras from a distance and do not feed them</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-details" aria-expanded="false" aria-controls="details-parque-barigui">View details</button>
+            <a href="#find-way" class="btn btn-map map-link" aria-label="Map of The Barigui Park" data-place="Parque Barigui, Curitiba">Map</a>
+            <button type="button" class="btn btn-fav" aria-pressed="false">Add to Favourites</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. Mercado Municipal (Municipal Market) -->
+      <article class="card" id="mercado-municipal" data-id="mercado-municipal" data-category="food">
+        <div class="card-photo">
+          <img src="../media/images/mercado-municipal.webp" alt="Rows of bananas, oranges, apples and other fruit on green stalls inside the Mercado Municipal" width="820" height="615">
+          <span class="photo-credit">Photo: Marcos Souza / Dreamstime</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Food</p>
+          <h2 class="card-title">The Municipal Market (Mercado Municipal)</h2>
+          <p class="card-desc">Fresh food, coffee and local products.</p>
+          <p class="card-location">Centre (Av. Sete de Setembro)</p>
+          <div class="card-details" id="details-mercado-municipal" hidden>
+            <p>The city's main public market, with stalls selling fresh produce, cheese and spices, plus cafés and a food court. It was home to Brazil's first organic food court.</p>
+            <ul>
+              <li>Best for: lunch, local products, souvenirs</li>
+              <li>Tip: go in the morning, when the stalls are full</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-details" aria-expanded="false" aria-controls="details-mercado-municipal">View details</button>
+            <a href="#find-way" class="btn btn-map map-link" aria-label="Map of The Municipal Market" data-place="Mercado Municipal, Curitiba">Map</a>
+            <button type="button" class="btn btn-fav" aria-pressed="false">Add to Favourites</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5. Museu Oscar Niemeyer (Oscar Niemeyer Museum) -->
+      <article class="card" id="museu-oscar-niemeyer" data-id="museu-oscar-niemeyer" data-category="museum">
+        <div class="card-photo">
+          <img src="../media/images/museu-oscar-niemeyer.webp" alt="The eye-shaped building of the Museu Oscar Niemeyer on a yellow tower above a reflecting pool at sunset" width="900" height="675">
+          <span class="photo-credit">Photo: Marcos Souza / Dreamstime</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Museum</p>
+          <h2 class="card-title">The Oscar Niemeyer Museum</h2>
+          <p class="card-desc">The famous "Museum of the Eye".</p>
+          <p class="card-location">Centro Cívico</p>
+          <div class="card-details" id="details-museu-oscar-niemeyer" hidden>
+            <p>Designed by the architect Oscar Niemeyer and opened in 2002, it shows art, design and photography. It is one of the largest museums in Latin America.</p>
+            <ul>
+              <li>Opening hours: Tuesday to Sunday</li>
+              <li>Price: paid entry, half price for students</li>
+              <li>Tip: walk under the "eye" to see the reflecting pool</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-details" aria-expanded="false" aria-controls="details-museu-oscar-niemeyer">View details</button>
+            <a href="#find-way" class="btn btn-map map-link" aria-label="Map of The Oscar Niemeyer Museum" data-place="Museu Oscar Niemeyer, Curitiba">Map</a>
+            <button type="button" class="btn btn-fav" aria-pressed="false">Add to Favourites</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6. Restaurant Madalosso (Santa Felicidade) -->
+      <article class="card" id="santa-felicidade" data-id="santa-felicidade" data-category="food">
+        <div class="card-photo">
+          <img src="../media/images/santa-felicidade.webp" alt="Entrance sign of Restaurante Madalosso, open since 1963, beside a fountain in Santa Felicidade" width="739" height="415">
+          <span class="photo-credit">Photo: Vinicius Bacarin / Dreamstime</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Food</p>
+          <h2 class="card-title">The Madalosso Restaurant</h2>
+          <p class="card-desc">Italian neighbourhood with huge family restaurants.</p>
+          <p class="card-location">Santa Felicidade (north-west)</p>
+          <div class="card-details" id="details-santa-felicidade" hidden>
+            <p>A neighbourhood founded by Italian immigrants. Its main avenue is lined with traditional restaurants serving pasta, polenta and chicken in large family-style meals. The best known, Restaurante Madalosso, has been open since 1963.</p>
+            <ul>
+              <li>Best for: lunch or dinner with family and friends</li>
+              <li>Tip: come hungry; portions are very large</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-details" aria-expanded="false" aria-controls="details-santa-felicidade">View details</button>
+            <a href="#find-way" class="btn btn-map map-link" aria-label="Map of The Madalosso Restaurant" data-place="Restaurante Madalosso, Curitiba">Map</a>
+            <button type="button" class="btn btn-fav" aria-pressed="false">Add to Favourites</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7. Memorial Ucraniano (Ukrainian Memorial) -->
+      <article class="card" id="memorial-ucraniano" data-id="memorial-ucraniano" data-category="culture">
+        <div class="card-photo">
+          <img src="../media/images/memorial-ucraniano.webp" alt="Aerial view of the wooden Ukrainian-style church with an onion dome, its bell tower and tall araucaria pines in Parque Tingui" width="900" height="600">
+          <span class="photo-credit">Photo: Cristianlourenco / Dreamstime</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Culture</p>
+          <h2 class="card-title">The Ukrainian Memorial</h2>
+          <p class="card-desc">Wooden church honouring Ukrainian immigrants.</p>
+          <p class="card-location">Tingui Park (north-west)</p>
+          <div class="card-details" id="details-memorial-ucraniano" hidden>
+            <p>A wooden church in traditional Ukrainian style, built in Parque Tingui to honour the Ukrainian immigrants who settled in Paraná. It also has a small shop with painted eggs (pêssankas).</p>
+            <ul>
+              <li>Price: free</li>
+              <li>Best for: architecture, photos, a walk in the park</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-details" aria-expanded="false" aria-controls="details-memorial-ucraniano">View details</button>
+            <a href="#find-way" class="btn btn-map map-link" aria-label="Map of The Ukrainian Memorial" data-place="Memorial Ucraniano, Curitiba">Map</a>
+            <button type="button" class="btn btn-fav" aria-pressed="false">Add to Favourites</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8. Rua XV (15th of November Street) -->
+      <article class="card" id="rua-xv" data-id="rua-xv" data-category="shopping">
+        <div class="card-photo">
+          <img src="../media/images/rua-xv.webp" alt="Rua XV de Novembro, a pedestrian street with historic buildings and the red Bondinho da Leitura tram" width="900" height="600">
+          <span class="photo-credit">Photo: Leandro Hideki Umemura / Dreamstime</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Shopping</p>
+          <h2 class="card-title">The 15th of November Street (Rua XV)</h2>
+          <p class="card-desc">A historic pedestrian street in the heart of the city.</p>
+          <p class="card-location">Centre of city</p>
+          <div class="card-details" id="details-rua-xv" hidden>
+            <p>Also known as Rua das Flores, it became Brazil's first pedestrian street in 1972. It is lined with historic buildings, shops and cafés.</p>
+            <ul>
+              <li>Price: free</li>
+              <li>Best for: architecture, photos, a walk downtown</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-details" aria-expanded="false" aria-controls="details-rua-xv">View details</button>
+            <a href="#find-way" class="btn btn-map map-link" aria-label="Map of The 15th of November Street" data-place="Rua XV de Novembro, Curitiba">Map</a>
+            <button type="button" class="btn btn-fav" aria-pressed="false">Add to Favourites</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 9. Parque Tanguá (Tanguá Park) -->
+      <article class="card" id="parque-tangua" data-id="parque-tangua" data-category="park">
+        <div class="card-photo">
+          <img src="../media/images/parque-tangua.webp" alt="Parque Tanguá, with a waterfall falling from the viewpoint into the old quarry" width="900" height="600">
+          <span class="photo-credit">Photo: Cristianlourenco / Dreamstime</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Park</p>
+          <h2 class="card-title">The Tangua Park</h2>
+          <p class="card-desc">A green space with beautiful landscapes and a viewpoint.</p>
+          <p class="card-location">Parque Tanguá (north)</p>
+          <div class="card-details" id="details-parque-tangua" hidden>
+            <p>A park built in a former quarry, with a garden, a lake, a waterfall and a viewpoint that is popular at sunset.</p>
+            <ul>
+              <li>Price: free</li>
+              <li>Best for: nature, sunset photos, a walk in the park</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-details" aria-expanded="false" aria-controls="details-parque-tangua">View details</button>
+            <a href="#find-way" class="btn btn-map map-link" aria-label="Map of The Tangua Park" data-place="Parque Tanguá, Curitiba">Map</a>
+            <button type="button" class="btn btn-fav" aria-pressed="false">Add to Favourites</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 16. Hard Rock Cafe Curitiba -->
+      <article class="card" id="hard-rock-cafe" data-id="hard-rock-cafe" data-category="food">
+        <div class="card-photo">
+          <img src="../media/images/hard-rock-cafe.webp" alt="Modern grey building of the Hard Rock Cafe Curitiba with a giant blue neon guitar on its façade at dusk" width="1200" height="800">
+          <span class="photo-credit">Photo: Alf Ribeiro / Dreamstime</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Food</p>
+          <h2 class="card-title">The Hard Rock Cafe</h2>
+          <p class="card-desc">Rock music, burgers and a giant guitar on the façade.</p>
+          <p class="card-location">Batel</p>
+          <div class="card-details" id="details-hard-rock-cafe" hidden>
+            <p>Opened in 2015, it was the first Hard Rock Cafe in Brazil. The three-floor building has bars, stages for live music and rock memorabilia on the walls, and it is certified as a sustainable (LEED) building.</p>
+            <ul>
+              <li>Address: Rua Buenos Aires, 50 &ndash; Batel</li>
+              <li>Best for: dinner with live music</li>
+              <li>Tip: book a table on weekend nights</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-details" aria-expanded="false" aria-controls="details-hard-rock-cafe">View details</button>
+            <a href="#find-way" class="btn btn-map map-link" aria-label="Map of The Hard Rock Cafe" data-place="Hard Rock Cafe, Curitiba">Map</a>
+            <button type="button" class="btn btn-fav" aria-pressed="false">Add to Favourites</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 10. Torre Panorâmica (Panoramic Tower) -->
+      <article class="card" id="torre-panoramica" data-id="torre-panoramica" data-category="landmark">
+        <div class="card-photo">
+          <img src="../media/images/torre-panoramica.webp" alt="The Torre Panorâmica, a tall concrete tower with a round glass observation deck, above the city" width="1200" height="800">
+          <span class="photo-credit">Photo: Daniel Castellano / SMCS</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Landmark</p>
+          <h2 class="card-title">The Panoramic Tower (Torre Panorâmica)</h2>
+          <p class="card-desc">A 109.5-metre tower with a 360° view of the city.</p>
+          <p class="card-location">Mercês</p>
+          <div class="card-details" id="details-torre-panoramica" hidden>
+            <p>Opened in 1991, it is the only telephone tower in Brazil with an observation deck open to visitors. From the top you can see the whole city, its parks and, on clear days, the Serra do Mar mountains.</p>
+            <ul>
+              <li>Opening hours: daily, 10am to 6pm</li>
+              <li>Getting there: a stop on the Tourism Line</li>
+              <li>Tip: go at the end of the afternoon for the sunset</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-details" aria-expanded="false" aria-controls="details-torre-panoramica">View details</button>
+            <a href="#find-way" class="btn btn-map map-link" aria-label="Map of The Panoramic Tower" data-place="Torre Panorâmica, Curitiba">Map</a>
+            <button type="button" class="btn btn-fav" aria-pressed="false">Add to Favourites</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 11. Largo da Ordem (Historic Centre) -->
+      <article class="card" id="largo-da-ordem" data-id="largo-da-ordem" data-category="culture">
+        <div class="card-photo">
+          <img src="../media/images/largo-da-ordem.webp" alt="Colourful historic houses and a white clock tower on a cobbled square in the Largo da Ordem" width="1200" height="800">
+          <span class="photo-credit">Photo: Alessandro Sangiorgi / Dreamstime</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Culture</p>
+          <h2 class="card-title">The Historic Centre (Largo da Ordem)</h2>
+          <p class="card-desc">Cobbled streets, old churches and a big Sunday craft fair.</p>
+          <p class="card-location">Centre (São Francisco)</p>
+          <div class="card-details" id="details-largo-da-ordem" hidden>
+            <p>The heart of Curitiba's historic centre, around the Igreja da Ordem, the oldest church in the city. Every Sunday morning it hosts one of the biggest craft fairs in Brazil, with hundreds of stalls.</p>
+            <ul>
+              <li>Sunday fair: 9am to 2pm</li>
+              <li>Price: free</li>
+              <li>Tip: try a pastel (fried pastry) at the fair</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-details" aria-expanded="false" aria-controls="details-largo-da-ordem">View details</button>
+            <a href="#find-way" class="btn btn-map map-link" aria-label="Map of The Historic Centre" data-place="Largo da Ordem, Curitiba">Map</a>
+            <button type="button" class="btn btn-fav" aria-pressed="false">Add to Favourites</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 12. Museu Paranaense (Paraná Museum) -->
+      <article class="card" id="museu-paranaense" data-id="museu-paranaense" data-category="museum">
+        <div class="card-photo">
+          <img src="../media/images/museu-paranaense.webp" alt="Grey historic building of the Museu Paranaense with its entrance sign" width="1200" height="800">
+          <span class="photo-credit">Photo: Wikimedia Commons</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Museum</p>
+          <h2 class="card-title">The Parana Museum (Museu Paranaense)</h2>
+          <p class="card-desc">Founded in 1876, the third oldest museum in Brazil.</p>
+          <p class="card-location">Centre (São Francisco)</p>
+          <div class="card-details" id="details-museu-paranaense" hidden>
+            <p>The oldest museum in the state of Paraná, with a collection of about 500,000 items in history, archaeology and anthropology. It stands a short walk from the Largo da Ordem.</p>
+            <ul>
+              <li>Best for: history, archaeology, art</li>
+              <li>Tip: combine it with a walk in the historic centre</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-details" aria-expanded="false" aria-controls="details-museu-paranaense">View details</button>
+            <a href="#find-way" class="btn btn-map map-link" aria-label="Map of The Parana Museum" data-place="Museu Paranaense, Curitiba">Map</a>
+            <button type="button" class="btn btn-fav" aria-pressed="false">Add to Favourites</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 13. Passeio Público (Public Promenade) -->
+      <article class="card" id="passeio-publico" data-id="passeio-publico" data-category="park">
+        <div class="card-photo">
+          <img src="../media/images/passeio-publico.webp" alt="Aerial view of the Passeio Público, with its lake, trees and flower beds among the buildings of central Curitiba" width="1200" height="800">
+          <span class="photo-credit">Photo: Daniel Castellano / SMCS</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Park</p>
+          <h2 class="card-title">The Public Promenade (Passeio Público)</h2>
+          <p class="card-desc">Curitiba's oldest park, opened in 1886.</p>
+          <p class="card-location">Centre</p>
+          <div class="card-details" id="details-passeio-publico" hidden>
+            <p>Created on a drained marsh by the Belém River, it was the city's first park and its first zoo. Today it has lakes, islands, bridges and many birds, right in the city centre.</p>
+            <ul>
+              <li>Price: free</li>
+              <li>Best for: a short walk between visits in the centre</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-details" aria-expanded="false" aria-controls="details-passeio-publico">View details</button>
+            <a href="#find-way" class="btn btn-map map-link" aria-label="Map of The Public Promenade" data-place="Passeio Público, Curitiba">Map</a>
+            <button type="button" class="btn btn-fav" aria-pressed="false">Add to Favourites</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 14. Bosque Alemão (German Woods) -->
+      <article class="card" id="bosque-alemao" data-id="bosque-alemao" data-category="park">
+        <div class="card-photo">
+          <img src="../media/images/bosque-alemao.webp" alt="Yellow arched façade surrounded by flower beds and trees in the Bosque Alemão" width="1200" height="800">
+          <span class="photo-credit">Photo: Mario742 / Dreamstime</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Park</p>
+          <h2 class="card-title">The German Woods (Bosque Alemão)</h2>
+          <p class="card-desc">A forest trail that tells the story of Hansel and Gretel.</p>
+          <p class="card-location">Vista Alegre</p>
+          <div class="card-details" id="details-bosque-alemao" hidden>
+            <p>A park that honours the German immigrants. It has the Oratório de Bach, a copy of an old neo-Gothic church, the Hansel and Gretel trail through the woods and a 15-metre lookout tower.</p>
+            <ul>
+              <li>Price: free</li>
+              <li>Getting there: a stop on the Tourism Line</li>
+              <li>Best for: families with children</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-details" aria-expanded="false" aria-controls="details-bosque-alemao">View details</button>
+            <a href="#find-way" class="btn btn-map map-link" aria-label="Map of The German Woods" data-place="Bosque Alemão, Curitiba">Map</a>
+            <button type="button" class="btn btn-fav" aria-pressed="false">Add to Favourites</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 15. Shopping Estação -->
+      <article class="card" id="shopping-estacao" data-id="shopping-estacao" data-category="shopping">
+        <div class="card-photo">
+          <img src="../media/images/shopping-estacao.webp" alt="Glass façade of the Shopping Estação, with a clock tower on top, on a sunny day" width="1200" height="800">
+          <span class="photo-credit">Photo: Luiz Torres / Dreamstime</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Shopping</p>
+          <h2 class="card-title">The Railway Shopping (Shopping Estação)</h2>
+          <p class="card-desc">A shopping centre built in the old railway station.</p>
+          <p class="card-location">Rebouças</p>
+          <div class="card-details" id="details-shopping-estacao" hidden>
+            <p>The city's old railway station, opened in 1885, is now a shopping centre. Inside, the free Railway Museum (Museu Ferroviário) is the only museum in Brazil inside a shopping centre.</p>
+            <ul>
+              <li>Railway Museum: free entry</li>
+              <li>Best for: shopping, food court, cinema, a rainy day</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-details" aria-expanded="false" aria-controls="details-shopping-estacao">View details</button>
+            <a href="#find-way" class="btn btn-map map-link" aria-label="Map of The Railway Shopping" data-place="Shopping Estação, Curitiba">Map</a>
+            <button type="button" class="btn btn-fav" aria-pressed="false">Add to Favourites</button>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- ===== Find Them on the Map: one map, linked to every attraction ===== -->
+    <section class="find-way" id="find-way">
+      <h2>Find Them on the Map</h2>
+      <p class="section-intro">Choose an attraction, or press "Map" on any card above, to see where it is in Curitiba.</p>
+
+      <div class="map-choose">
+        <label for="map-select">Show on the map</label>
+        <select id="map-select">
+          <option value="Curitiba, Paraná, Brazil">All of Curitiba</option>
+          <option value="Jardim Botânico, Curitiba">The Botanical Garden (Jardim Botânico)</option>
+          <option value="Ópera de Arame, Curitiba">The Wire Opera House (Ópera de Arame)</option>
+          <option value="Parque Barigui, Curitiba">The Barigui Park (Parque Barigui)</option>
+          <option value="Mercado Municipal, Curitiba">The Municipal Market (Mercado Municipal)</option>
+          <option value="Museu Oscar Niemeyer, Curitiba">The Oscar Niemeyer Museum</option>
+          <option value="Restaurante Madalosso, Curitiba">The Madalosso Restaurant</option>
+          <option value="Memorial Ucraniano, Curitiba">The Ukrainian Memorial</option>
+          <option value="Rua XV de Novembro, Curitiba">The 15th of November Street (Rua XV)</option>
+          <option value="Parque Tanguá, Curitiba">The Tangua Park</option>
+          <option value="Hard Rock Cafe, Curitiba">The Hard Rock Cafe</option>
+          <option value="Torre Panorâmica, Curitiba">The Panoramic Tower (Torre Panorâmica)</option>
+          <option value="Largo da Ordem, Curitiba">The Historic Centre (Largo da Ordem)</option>
+          <option value="Museu Paranaense, Curitiba">The Parana Museum (Museu Paranaense)</option>
+          <option value="Passeio Público, Curitiba">The Public Promenade (Passeio Público)</option>
+          <option value="Bosque Alemão, Curitiba">The German Woods (Bosque Alemão)</option>
+          <option value="Shopping Estação, Curitiba">The Railway Shopping (Shopping Estação)</option>
+        </select>
+      </div>
+
+      <div class="map-frame">
+        <iframe id="attraction-map"
+          src="https://maps.google.com/maps?q=Curitiba%2C%20Paran%C3%A1%2C%20Brazil&amp;z=12&amp;output=embed"
+          title="Map of Curitiba"
+          loading="lazy"></iframe>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <!-- Footer / Contact Us -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <h3>Contact Us</h3>
+      <p>Email: <a href="mailto:infocuritiba@mywebsite.com">infocuritiba@mywebsite.com</a></p>
+      <p>Phone: +55 41 9123 456789</p>
+      <p>Address: Rua XV, 101, Curitiba, Brazil</p>
+      <div class="social-links">
+        <a href="https://www.facebook.com/curitiba" target="_blank" rel="noopener">Facebook</a> | <a href="https://www.instagram.com/curitiba" target="_blank" rel="noopener">Instagram</a> | <a href="https://twitter.com/curitiba" target="_blank" rel="noopener">Twitter</a>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; 2026 Curitiba City Guide. All rights reserved.</p>
+      <p>CPU4104 Web Development | Made by Daniel Camargo Moreira | Student ID: G1418730 | Global Banking School, London</p>
+    </div>
+  </footer>
+
+</body>
+</html>
