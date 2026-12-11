@@ -10,6 +10,7 @@ Built for the **CPU4104 Web Development** summative assessment (S1), using only 
 - **Module:** CPU4104 Web Development
 - **Lecturer:** Dr Taiwo Marcus Akinmuyisitan
 - **Institution:** Global Banking School, London
+- **Partner:** Bath Spa University (BSU)
 
 **Live website:** https://gbs-web-development-jun-25-cohort.github.io/G1418730-Curitiba/  
 **GitHub repository:** https://github.com/GBS-Web-Development-Jun-25-cohort/G1418730-Curitiba  
