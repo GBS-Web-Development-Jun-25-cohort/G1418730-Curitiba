@@ -7,6 +7,8 @@ Built for the **CPU4104 Web Development** summative assessment (S1), using only 
 
 - **Student:** Daniel Camargo Moreira
 - **Student ID:** G1418730
+- **Module:** CPU4104 Web Development
+- **Lecturer:** Dr Taiwo Marcus Akinmuyisitan
 - **Institution:** Global Banking School, London
 
 **Live website:** https://gbs-web-development-jun-25-cohort.github.io/G1418730-Curitiba/  
