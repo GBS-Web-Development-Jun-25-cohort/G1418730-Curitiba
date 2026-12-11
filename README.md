@@ -9,6 +9,10 @@ Built for the **CPU4104 Web Development** summative assessment (S1), using only 
 - **Student ID:** G1418730
 - **Institution:** Global Banking School, London
 
+**Live website:** https://gbs-web-development-jun-25-cohort.github.io/G1418730-Curitiba/  
+**GitHub repository:** https://github.com/GBS-Web-Development-Jun-25-cohort/G1418730-Curitiba  
+**Figma design:** https://www.figma.com/design/S3ArH5NqD456ExPrq5LJQu/Curitiba-City-Guide
+
 ---
 
 ## Pages
@@ -27,6 +31,7 @@ Built for the **CPU4104 Web Development** summative assessment (S1), using only 
 Curitiba City Guide/
 ├── README.md
 ├── favicon.ico
+├── index.html           Opens pages/index.html (so the main link of the site works)
 ├── evidence/            Screenshots of the Figma design, W3C validator and Lighthouse tests
 ├── css/
 │   └── style.css        All the styles, including the mobile media queries at the end
@@ -83,7 +88,7 @@ Every page has its own `<title>`, a `meta description`, an `author` meta tag and
 
 ## Analytics
 
-The Google tag (Google Analytics 4, Measurement ID `G-197BR9H4ZR`) is installed at the top of the `<head>` of every page. It counts visits once the website is published online (for example on GitHub Pages).
+The Google tag (Google Analytics 4, Measurement ID `G-197BR9H4ZR`) is installed at the top of the `<head>` of every page. It counts the visits to the published website on GitHub Pages: the Realtime report shows the active users (`evidence/Analytics-realtime.png`).
 
 ## Testing and fixes
 
@@ -92,7 +97,7 @@ The pages were tested with the **W3C Markup Validator** and **Lighthouse** (Chro
 | # | Problem | Cause | Fix | Evidence |
 |---|---|---|---|---|
 | 1 | The W3C validator showed the error "Stray end tag `main`" on the Home page. | `pages/index.html` had two `</main>` closing tags. | Removed the extra `</main>`; the validator now shows "No errors or warnings". | `Problem1.png`, `Fix1.png` |
-| 2 | Google Analytics was not counting visits. | The tag loaded the Tag Manager file (`gtm.js`) and had no `gtag('config', ...)` line, so no page views were sent. | Replaced it on all 5 pages with the official Google Analytics 4 tag (`gtag/js?id=G-197BR9H4ZR` and `gtag('config', 'G-197BR9H4ZR')`). | `Problem2.png`, `Fix2.png` |
+| 2 | Google Analytics was not counting visits. | The tag loaded the Tag Manager file (`gtm.js`) and had no `gtag('config', ...)` line, so no page views were sent. | Replaced it on all 5 pages with the official Google Analytics 4 tag (`gtag/js?id=G-197BR9H4ZR` and `gtag('config', 'G-197BR9H4ZR')`). | `Problem2.png`, `Fix2.png`, `Analytics-realtime.png` |
 
 After the fixes, all five pages pass the W3C validator (`Validator-*.png`) and score 100 for Accessibility in Lighthouse (`Lighthouse-*.png`).
 
